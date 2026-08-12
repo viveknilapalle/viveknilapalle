@@ -39,4 +39,4 @@ LinkedIn:
 https://linkedin.com/in/viveknilapalle
 
 Portfolio:
-https://viveknilapalle.vercel.app/
+https://viveknilaplle.vercel.app/
