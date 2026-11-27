@@ -144,7 +144,7 @@ Continuously experimenting with machine learning, NLP and intelligent applicatio
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://viveknilapalle.vercel.app/">
+<a href="https://viveknilaplle.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
