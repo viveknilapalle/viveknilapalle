@@ -1,19 +1,14 @@
 
-<!-- ========== ANIMATED HEADER ========== -->
-
+<!-- ANIMATED HEADER -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Vivek%20Nilapalle&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Turning%20Data%20Into%20Insights&descAlignY=55&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Data+Analytics+Enthusiast;Machine+Learning+Explorer;Python+%7C+SQL+%7C+Power+BI;Building+Projects+That+Solve+Problems" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Data+Analytics+Enthusiast;Machine+Learning+Explorer;Python+%7C+SQL+%7C+Power+BI;Building+Projects+That+Solve+Problems"/>
 
 <br/>
 
-<a href="https://github.com/viveknilapalle">
-<img src="https://komarev.com/ghpvc/?username=viveknilapalle&style=flat-square&color=blue" alt="Profile Views"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=viveknilapalle&style=flat-square&color=blue"/>
 
 </div>
 
@@ -23,8 +18,8 @@
 
 Hello! I'm **Vivek Nilapalle**, passionate about exploring data, developing intelligent solutions, and transforming raw information into meaningful insights.
 
-- 📊 Interested in **Data Analytics, Data Science & Business Intelligence**.
-- 🤖 Exploring **Machine Learning, Deep Learning and NLP**.
+- 📊 Interested in Data Analytics, Data Science & Business Intelligence.
+- 🤖 Exploring Machine Learning, Deep Learning and NLP.
 - 🐍 Working with Python and SQL to solve analytical problems.
 - 📈 Building interactive dashboards using Power BI.
 - 🌱 Continuously learning and exploring new technologies.
@@ -37,12 +32,12 @@ Hello! I'm **Vivek Nilapalle**, passionate about exploring data, developing inte
 <div align="center">
 
 ### Programming Languages
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,php" />
+
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,php"/>
 
 ### Data Analytics & Machine Learning
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sklearn,tensorflow" />
 
-<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sklearn,tensorflow"/>
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
@@ -51,7 +46,8 @@ Hello! I'm **Vivek Nilapalle**, passionate about exploring data, developing inte
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 
 ### Web Development & Tools
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,django,git,github,vscode" />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,django,git,github,vscode"/>
 
 </div>
 
@@ -69,7 +65,7 @@ Content-based movie recommendation system using the TMDB 5000 dataset.
 
 **Tech:** Python, Scikit-learn, NLTK, Streamlit
 
-[View Repository](https://github.com/viveknilapalle/Movie_Recommender_System)
+<a href="https://github.com/viveknilapalle/Movie_Recommender_System">View Repository</a>
 
 </td>
 <td width="50%">
@@ -80,8 +76,11 @@ SQL-based analysis of product inventory, pricing, discounts, stock availability 
 
 **Tech:** SQL, Data Analytics
 
+<a href="https://github.com/viveknilapalle/Zepto_SQL_Analytics">View Repository</a>
+
 </td>
 </tr>
+
 <tr>
 <td width="50%">
 
@@ -91,14 +90,43 @@ Exploratory data analysis and interactive dashboards to understand grocery sales
 
 **Tech:** Python, SQL, Power BI
 
+<a href="https://github.com/viveknilapalle/Blinkit_Sales_Analytics_Dashboard">View Repository</a>
+
 </td>
 <td width="50%">
 
-### 🧠 Exploring AI & ML
+### 🎓 Student Placement Prediction
 
-Continuously experimenting with machine learning, NLP and intelligent applications.
+Machine learning application predicting student placement outcomes using academic and skill-related features.
 
-**Focus:** ML, DL, NLP and RAG
+**Tech:** Python, Scikit-learn, XGBoost, Flask
+
+<a href="https://github.com/viveknilapalle/Student-Placement-Prediction-">View Repository</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🎥 Netflix Power BI Dashboard
+
+Interactive dashboard exploring Netflix content, ratings, directors and release trends.
+
+**Tech:** Power BI, DAX, Power Query
+
+<a href="https://github.com/viveknilapalle/Netflix-PowerBI-Dashboard">View Repository</a>
+
+</td>
+<td width="50%">
+
+### 👥 Mall Customer Data Analysis
+
+Exploratory analysis of customer demographics, annual income and spending behaviour.
+
+**Tech:** Python, Pandas, EDA, Data Visualization
+
+<a href="https://github.com/viveknilapalle/Mall-Customer-Data-Analysis">View Repository</a>
 
 </td>
 </tr>
@@ -106,29 +134,26 @@ Continuously experimenting with machine learning, NLP and intelligent applicatio
 
 ---
 
-## 📊 GitHub Statistics
+## 🎓 Education
 
-<div align="center">
+**Bachelor of Technology — Computer Science & Engineering**
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=viveknilapalle&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+Government College of Engineering, Jalgaon
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viveknilapalle&layout=compact&theme=tokyonight&hide_border=true"/>
+CGPA: 8.37
 
-<br/>
+**Higher Secondary Certificate (HSC)**
 
-<img src="https://streak-stats.demolab.com?user=viveknilapalle&theme=tokyonight&hide_border=true" width="70%"/>
-
-</div>
+Maharashtra State Board | 96.83%
 
 ---
 
-## 🐍 Contribution Activity
+## 🏆 Certifications
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/viveknilapalle/viveknilapalle/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-
-</div>
+- Python for Data Science — NPTEL
+- Introduction to Machine Learning — NPTEL
+- Deep Learning — NPTEL
+- Statistics for Data Science and Business Analysis — Udemy
 
 ---
 
@@ -137,11 +162,11 @@ Continuously experimenting with machine learning, NLP and intelligent applicatio
 <div align="center">
 
 <a href="https://linkedin.com/in/viveknilapalle">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/viveknilapalle">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://viveknilaplle.vercel.app/">
